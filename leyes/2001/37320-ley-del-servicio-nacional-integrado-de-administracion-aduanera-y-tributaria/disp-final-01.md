@@ -1,0 +1,1 @@
+PRIMERA. Lo previsto en el artículo 22 de esta Ley será aplicable a los funcionarios y las funcionarias de carrera aduanera y tributaria del Servicio Nacional Integrado de Administración Aduanera y Tributaria (SENIAT), que a la fecha de entrada en vigencia de la presente Ley se encuentren ejerciendo cargos de libre nombramiento y remoción.
