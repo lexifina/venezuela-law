@@ -1,0 +1,1 @@
+Tercera. El presente Decreto Ley entrará en vigencia a partir de su publicación en la Gaceta Oficial de la República Bolivariana de Venezuela. Dado en Caracas, a los tres días del mes de noviembre del año dos mil uno. Año 191º de la Independencia y 142º de la Federación. (L.S.) Hugo Chávez Frías
