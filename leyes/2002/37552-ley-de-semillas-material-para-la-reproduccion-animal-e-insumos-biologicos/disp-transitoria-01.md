@@ -1,0 +1,1 @@
+Primera. El Ministerio con competencia en la materia, nombrará un Comité Provisorio para la puesta en marcha del Instituto Nacional de Semilla y Material para Reproducción Animal, el cual velará por las acciones necesarias para la aplicación de la presente Ley.
