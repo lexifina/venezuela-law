@@ -1,0 +1,1 @@
+Segunda: Los procedimientos, trámites y recursos contra los actos emanados de la Superintendencia de Servicios de Certificación Electrónica, se regirán por lo previsto. en la Ley Orgánica de Procedimientos Administrativos.
