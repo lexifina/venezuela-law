@@ -1,0 +1,1 @@
+Séptima:Los integrantes de la Junta Directiva del actual Consejo Nacional Electoral continuarán en el ejercicio de las funciones inherentes al cargo que desempeñan hasta tanto se designen y tomen posesión de sus cargos las nuevas autoridades de ese organismo, y sus decisiones se harán de conformidad con esta Ley.
