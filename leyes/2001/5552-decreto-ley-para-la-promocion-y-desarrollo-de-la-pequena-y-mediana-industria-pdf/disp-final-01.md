@@ -1,0 +1,1 @@
+Única.El Presente Decreto Ley entrará en vigencia a partir de su publicación en la Gaceta Oficial de la República Bolivariana de Venezuela. Dado en Caracas, a los nueve días del mes de noviembre de dos mil uno. Año 191°  de la Independencia y 142°  de la Federación. Hugo Chávez Frías
