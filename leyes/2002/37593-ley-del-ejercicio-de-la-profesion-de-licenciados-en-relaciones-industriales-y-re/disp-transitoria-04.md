@@ -1,0 +1,1 @@
+CUARTA: Mientras el Ejecutivo Nacional dicta el Reglamento de esta Ley, la Federación, los Colegios de Licenciados en Relaciones Industriales y Recursos Humanos y el Instituto de Previsión Social, se regirán por sus respectivos reglamentos internos.
