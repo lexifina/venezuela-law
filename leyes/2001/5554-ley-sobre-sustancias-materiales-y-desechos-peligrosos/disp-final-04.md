@@ -1,0 +1,1 @@
+Cuarta. La generación, uso y manejo de sustancias explosivas que por razones de seguridad y defensa estén destinadas al uso militar quedan sujetas al control del Ministerio de la Defensa, de conformidad con la ley especial que regula la materia.
