@@ -1,0 +1,1 @@
+Tercera: Los aspirantes, comprendidos en las Disposiciones Transitorias Primera y Segunda de esta Ley, deberán hacer su solicitud de admisión ante el colegio de la entidad federal correspondiente y presentar los recaudos solicitados dentro de los trescientos sesenta (360) días siguientes a la promulgación de esta Ley, lapso después del cual no se admitirá ninguna so licitud.
