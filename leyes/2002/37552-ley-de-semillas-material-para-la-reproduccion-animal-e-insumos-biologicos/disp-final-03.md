@@ -1,0 +1,1 @@
+Tercera : En cuanto no contraríen las disposiciones de esta Ley, pueden ser utilizadas supletoriamente las Normas de la Asociación Internacional para Pruebas de Semillas y la Asociación de Analistas de Semillas.
