@@ -1,0 +1,1 @@
+Cuarta. Los expedientes que cursen ante el Tribunal de la Carrera Administrativa serán distribuidos en un lapso máximo de treinta días continuos, conforme a la competencia territorial a que se refiere la Disposición Transitoria Primera de esta Ley. Durante este lapso se entenderán paralizados los procesos.
