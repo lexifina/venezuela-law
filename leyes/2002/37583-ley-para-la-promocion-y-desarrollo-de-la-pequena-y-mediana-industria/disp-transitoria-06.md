@@ -1,0 +1,1 @@
+Sexta. Los órganos de la Administración Central y Descentralizada, en un lapso de ciento ochenta (180) días contados a partir de la puesta en vigencia de la presente Ley, consignarán al Instituto de la Pequeña y Mediana Industria, prevista en el artículo 5 de esta Ley.
