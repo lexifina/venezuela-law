@@ -1,0 +1,1 @@
+Tercera:El Consejo Nacional Electoral dentro del primer año siguiente a su instalación elaborará el Proyecto de Ley de Registro del Estado Civil de las Personas, el Proyecto de Ley de los Procesos Electorales y de Referendos, y lo presentará ante la Asamblea Nacional.
