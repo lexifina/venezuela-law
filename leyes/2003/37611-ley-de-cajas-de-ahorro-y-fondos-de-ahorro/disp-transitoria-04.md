@@ -1,0 +1,1 @@
+CUARTA. Los miembros de los Consejos de Administración que para el momento de la entrada en vigencia de la presente Ley se encuentren en el ejercicio de sus funciones, deben presentar dentro de los tres (3) meses siguientes a la publicación del mismo en Gaceta Oficial de la República Bolivariana de Venezuela, los documentos establecidos en el Artículo 25 de la presente Ley.

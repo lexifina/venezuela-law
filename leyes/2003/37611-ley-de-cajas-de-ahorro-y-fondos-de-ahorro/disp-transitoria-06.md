@@ -1,0 +1,1 @@
+SEXTA. Las Normas Operativas de cajas de ahorro y fondos de ahorro, serán dictadas por las Superintendencia de Cajas de Ahorro dentro del plazo de ciento ochenta (180) días hábiles siguientes contados a partir de la publicación de la presente Ley en la Gaceta Oficial de la República Bolivariana de Venezuela.

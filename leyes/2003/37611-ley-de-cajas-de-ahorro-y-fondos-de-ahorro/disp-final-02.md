@@ -1,0 +1,1 @@
+SEGUNDA. Las disposiciones de la presente Ley, referidas a la elección y remoción de los integrantes de los Consejos de Administración y de Vigilancia contenidas en el artículo 32, no son aplicables a las asociaciones de carácter militar, las cuales se regirán por sus propios estatutos, siendo regulados en todo lo demás por lo establecido en la presente Ley. Exenciones
