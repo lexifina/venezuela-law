@@ -1,0 +1,1 @@
+Séptima. El Instituto Nacional de Desarrollo para la Pequeña y Mediana Industria (INAPYMI), en un lapso de ciento ochenta (180) días contados a partir de la puesta en vigencia de la presente Ley, pondrá en funcionamiento el Sistema de Taquilla Única, prevista en el artículo 36 de la presente Ley.
