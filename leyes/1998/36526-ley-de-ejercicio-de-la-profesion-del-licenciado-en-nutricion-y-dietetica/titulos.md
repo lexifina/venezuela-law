@@ -1,0 +1,17 @@
+TÍTULO II DEL EJERCICIO PROFESIONAL
+Capítulo I Disposiciones Fundamentales
+Capítulo II De los Profesionales
+Capítulo III De los Deberes y Derechos de los Licenciados en Nutrición y Dietética
+TÍTULO III DE LOS ORGANISMOS PROFESIONALES
+Capítulo I Del Colegio
+Sección Primera De la Asamblea
+Sección Segunda De la Junta Directiva
+Sección Tercera De los Tribunales Disciplinarios
+TÍTULO IV DEL EJERCICIO ILEGAL DE LA PROFESIÓN
+TÍTULO V DE LAS FALTAS A LA ÉTICA PROFESIONAL Y DE LAS
+TÍTULO VI DE LOS TÉCNICOS Y AUXILIARES DE NUTRICIÓN Y DIETÉTICA
+TÍTULO VII DE LA PREVISIÓN SOCIAL DE LOS LICENCIADOS EN
+TÍTULO VIII
+DISPOSICIONES FINALES
+TÍTULO IX
+DISPOSICIONES TRANSITORIAS
