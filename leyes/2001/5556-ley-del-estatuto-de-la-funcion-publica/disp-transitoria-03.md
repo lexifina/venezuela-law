@@ -1,0 +1,1 @@
+Tercera. Mientras se dicte la ley que regule la jurisdicción contencioso administrativa, el procedimiento a seguirse en segunda instancia será el previsto en la Ley Orgánica de la Corte Suprema de Justicia
