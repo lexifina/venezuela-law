@@ -1,0 +1,1 @@
+Tercera. El Instituto Nacional para el Desarrollo de la Pequeña y Mediana Industria (INAPYMI), se subroga en todos los derechos y obligaciones que correspondan a la Corporación de Desarrollo de la Pequeña y Mediana Industria (CORPOINDUSTRIA).

@@ -1,0 +1,1 @@
+Cuarta. El Ejecutivo Nacional, a través del ministerio del ramo, en un plazo de noventa (90) días contados a partir de la entrada en vigencia de la presente Ley, pondrá en funcionamiento el Instituto Nacional para el Desarrollo de la Pequeña y Mediana Industria (INAPYMI), debiendo presentar al Consejo de Ministros el Proyecto de Reglamento Interno del mismo.
