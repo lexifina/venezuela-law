@@ -1,0 +1,1 @@
+Segunda. Mientras no se hayan establecido los registros a que se refiere el parágrafo tercero del artículo 27 de esta Ley, los gremios nacionales aquí mencionados, deberán acreditar su inscripción ante el Servicio Nacional de Semilla, adscrito al Servicio Nacional de Investigaciones Agrícolas.

@@ -1,0 +1,1 @@
+Tercera. Serán reconocidos todos los registros legales existentes en el Servicio Nacional de Semillas y lo registrado en la Junta del Acuerdo de Cartagena conforme a las decisiones 345, 391 y 486, referidas al Régimen Común de Protección de los Derechos de los Obtentores de Variedades Vegetales de la Comunidad Andina.
