@@ -1,0 +1,1 @@
+SEGUNDA. Los estatutos de las cajas de ahorro y fondos de ahorro constituidas con anterioridad a la entrada en vigencia de la presente Ley, deben ser ajustados a las disposiciones del mismo, dentro del lapso de un (1) año, contado a partir de la fecha de su publicación en la Gaceta Oficial de la República Bolivariana de Venezuela.
