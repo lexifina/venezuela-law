@@ -1,0 +1,1 @@
+Primera. El Ejecutivo Nacional, por intermedio del Ministerio del Ambiente y de los Recursos Naturales, deberá proveer los medios adecuados al personal de aduanas y puntos de control que vigilan el almacenamiento y transporte de las sustancias, materiales y desechos peligrosos.

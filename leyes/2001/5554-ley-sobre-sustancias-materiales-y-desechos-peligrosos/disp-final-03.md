@@ -1,0 +1,1 @@
+Tercera. El Ejecutivo Nacional, por órgano de la autoridad competente, según sea el caso podrá restringir o prohibir el uso, importación y distribución de sustancias, materiales peligrosos que causen efectos nocivos a la salud y al ambiente, en coordinación con los organismos competentes del Estado.

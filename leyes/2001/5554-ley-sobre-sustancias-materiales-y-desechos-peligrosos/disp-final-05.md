@@ -1,0 +1,1 @@
+Quinta. El Ejecutivo Nacional, mediante Decreto, oída la opinión de la Comisión Presidencial para la Regulación y Control del Uso y Manejo de las Sustancias, Materiales y Desechos Peligrosos, establecerá la reglamentación técnica a la que deberá sujetarse la generación, uso y manejo de las sustancias, materiales y desechos peligrosos.

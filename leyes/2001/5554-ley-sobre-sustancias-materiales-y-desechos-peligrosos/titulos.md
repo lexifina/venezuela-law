@@ -1,0 +1,13 @@
+disposición final de los desechos peligrosos son una responsabilidad compartida
+TÍTULO II DE LAS SUSTANCIAS, MATERIALES Y DESECHOS PELIGROSOS
+Capítulo I Del Uso y Manejo
+Capítulo II Del Manejo de los Desechos Peligrosos
+disposición final de desechos peligrosos, así como los sitios destinados para tales
+TÍTULO III DE LOS DESECHOS PROVENIENTES
+TÍTULO IV DE LAS SUSTANCIAS, MATERIALES Y DESECHOS RADIACTIVOS
+TÍTULO V DE LOS PLAGUICIDAS
+TÍTULO VI DEL CONTROL DE LAS ACTIVIDADES QUE UTILICEN O GENEREN
+TÍTULO VII DE LAS SANCIONES
+DISPOSICIÓN DEROGATORIA
+DISPOSICIONES TRANSITORIAS
+DISPOSICIONES FINALES
