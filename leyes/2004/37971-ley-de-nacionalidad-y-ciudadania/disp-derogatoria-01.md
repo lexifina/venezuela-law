@@ -1,0 +1,1 @@
+Única: Se deroga la Ley de Naturalización, publicada en la Gaceta Oficial de la" República de Venezuela N* 24.301 de fecha 21 de julio de 1.955 y todas las demás disposiciones que coliden o contravengan lo dispuesto en esta Ley.
