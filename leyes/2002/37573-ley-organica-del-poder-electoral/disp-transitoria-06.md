@@ -1,0 +1,1 @@
+Sexta:Durante el año de entrada en vigencia de la presente Ley se continúa ejecutando la distribución general del Presupuesto de Gastos tal y como fue aprobada en la Ley de Presupuesto Anual vigente, debiendo el Poder Electoral cumplir en adelante con las normas inherentes a la materia presupuestaria de la ley.
