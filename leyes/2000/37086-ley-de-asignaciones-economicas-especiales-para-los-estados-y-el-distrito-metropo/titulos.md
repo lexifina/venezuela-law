@@ -1,0 +1,8 @@
+TITULO II DE LA DISTRIBUCIÓN DE LAS ASIGNACIONES ECONÓMICAS
+Capítulo I De las Asignaciones Económicas Especiales Derivadas de Hidrocarburos
+Capítulo II De las Asignaciones Económicas Especiales
+TITULO III DEL DESTINO DE LAS ASIGNACIONES
+TITULO IV
+DISPOSICIONES FINALES
+TITULO V
+DISPOSICIONES TRANSITORIAS
