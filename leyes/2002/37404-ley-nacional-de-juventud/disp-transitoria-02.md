@@ -1,0 +1,1 @@
+Segunda: Mientras se constituya el Consejo Nacional de la Juventud, la representación de ese organismo ante el Consejo Interinstitucional de la Juventud, será ejercida por tres (3) representantes de la Comisión Nacional de la Juventud.
