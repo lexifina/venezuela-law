@@ -1,0 +1,1 @@
+Primera. Para la instalación, por primera vez, de los Consejos Estadales de Planificación y Coordinación de Políticas Públicas, los plazos establecidos en los artículos 7 y 8 de esta Ley, comenzarán a contar a partir del día de entrada en vigencia de la presente Ley.
