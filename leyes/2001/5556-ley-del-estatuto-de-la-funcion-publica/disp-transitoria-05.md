@@ -1,0 +1,1 @@
+Quinta. Los procesos en curso ante el Tribunal de la Carrera Administrativa se continuarán sustanciando por los juzgados superiores de lo contencioso administrativo que resulten competentes. Los procesos que se encuentren actualmente en curso serán decididos conforme a la norma sustantiva y adjetiva prevista en la Ley de Carrera Administrativa.
