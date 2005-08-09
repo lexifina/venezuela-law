@@ -1,0 +1,1 @@
+Octava: Lo dispuesto en el Titulo VI, de la Coordinación Macroeconómica, artículos 89, 90, 91,92 y 93 de esta Ley, se aplicará hasta tanto sea promulgada por la correspondiente Ley de Coordinación Macroeconómica.

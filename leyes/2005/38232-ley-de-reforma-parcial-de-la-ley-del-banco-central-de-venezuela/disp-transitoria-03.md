@@ -1,0 +1,1 @@
+Tercera: El Presidente y los Directores del Banco Central de Venezuela actualmente en ejercicio, continuarán desempeñando sus funciones hasta cumplirse el período para el cual fueron designados por el Presidente de la República.
