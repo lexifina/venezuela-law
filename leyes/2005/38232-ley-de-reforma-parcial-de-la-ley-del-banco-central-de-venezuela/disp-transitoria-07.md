@@ -1,0 +1,1 @@
+Séptima: En el plazo de tres (3) meses desde la entrada en vigencia de esta Ley, el Directorio elaborará el registro de informaciones clasificadas como confidenciales, de acuerdo con lo determinado en la presente Ley.

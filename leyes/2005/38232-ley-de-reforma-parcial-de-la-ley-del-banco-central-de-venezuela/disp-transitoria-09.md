@@ -1,0 +1,1 @@
+Novena: A los fines de dar cumplimiento a lo previsto en el artículo 71 de esta Ley, el Banco Central de Venezuela cerrará y liquidará el correspondiente ejercicio económico al 30 de septiembre de 2002 y procederá a entregar las utilidades líquidas y recaudadas a la Tesorería Nacional, en el lapso establecido en el artículo arriba citado.

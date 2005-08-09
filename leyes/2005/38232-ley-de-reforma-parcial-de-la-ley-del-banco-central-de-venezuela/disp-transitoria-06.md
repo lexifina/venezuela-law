@@ -1,0 +1,1 @@
+Sexta: Se mantienen en vigencia los convenios cambiarios suscritos por el Ejecutivo Nacional y el Banco Central de Venezuela, en todo aquello que no colida con la presente Ley y mientras no sean reemplazados por nuevos convenios

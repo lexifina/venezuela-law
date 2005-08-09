@@ -1,0 +1,1 @@
+Primera: Las normas contenidas en la presente Ley serán de inmediata aplicación desde su entrada en vigencia, pero los procedimientos administrativos en marcha seguirán su curso hasta su conclusión definitiva. Así mismo, se ratifican el Estatuto de personal y demás disposiciones dictadas por el Directorio en el ámbito de su competencia.
