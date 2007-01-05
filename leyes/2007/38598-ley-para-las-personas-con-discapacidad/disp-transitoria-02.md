@@ -1,0 +1,1 @@
+Segunda. Los órganos y entes de la Administración Pública Nacional, Estadal y Municipal, y todas las personas naturales y jurídicas de derecho privado que presten servicios de transporte cumplirán con los artículos 37 y 38 de esta Ley, en un lapso no mayor de dos años contados a partir del primer año de entrada en vigencia de la presente Ley. N

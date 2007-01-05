@@ -1,0 +1,1 @@
+Cuarta. Dentro de los doce meses siguientes, contados a partir de la fecha de entrada en vigencia de la presente Ley, se procederá a la revisión, actualización y adecuación de las normas y reglamentaciones existentes en los ámbitos naciona estadal y municipal, 4 los fines de ajustarlas a las disposiciones de esta Ley.

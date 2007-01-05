@@ -1,0 +1,1 @@
+Tercera. Los órganos y entes de la Administración Pública Nacional, Estadal y Municipal, y todas las personas naturales y jurídicas de derecho privado, se adecuarán al Capítulo IV del Título II de esta Ley, dentro de los próximos tres años, contados a partir del primer año de entrada en vigencia de la presente Ley.
