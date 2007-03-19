@@ -1,0 +1,1 @@
+ÚNICA: Se deroga la Ley Orgánica del Ministerio Público, publicada en la Gaceta Oficial N* 5.262 Extraordinario de la República de Venezuela de fecha 11 de septiembre de 1998 y todas las disposiciones que contraríen esta ley.
