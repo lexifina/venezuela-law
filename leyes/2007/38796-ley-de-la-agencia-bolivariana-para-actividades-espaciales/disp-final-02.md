@@ -1,0 +1,1 @@
+Segunda. Desde la entrada en vigencia de esta Ley, todas las funciones y atribuciones de la Fundación Centro Espacial Venezolano pasarán a ser ejercidas por la Agencia Bolivariana para Actividades Espaciales (ABAE).
