@@ -1,0 +1,1 @@
+Séptima. Los contratos, convenios y acuerdos suscritos por el Servicio Autónomo de Sanidad Agropecuaria (SASA) conservarán su vigencia hasta la fecha de culminación que etlos mismos indiquen, salvo la resolución anticipada por acuerdo entre las partes o declarada por la Junta de Supresión de dicho Servicio.

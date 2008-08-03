@@ -1,0 +1,3 @@
+Octava. Una vez vencido el plazo establecido en la Disposición Transitoria Primera, o el de sus prórrogas, las acreencias y obligaciones que persistan a nombre del Servicio Autónomo de Sanidad Agropecuaria (SASA), continuarán a favor y a cargo, respectivamente, del Ministerio del Poder Popular con competencia en materia de agricultura y tierras.
+
+Novena, asta tanto sean asignados los recursos presupuestarios al Instituto Nacional de Salud Agricola Integra! (INSAI), los gastos para su funcionamiento se harán efectivos con cargo al presupuesto vigente del Servicio Autónomo de Sanidad Agropecuaria, a través de la Junta de Supresión de dicho Servicio.

@@ -1,0 +1,1 @@
+Quinta. Las contrataciones que deba realizar la Junta para la Supresión del Servicio Autónomo de Sanidad Agropecuaria (SASA) durante el proceso de supresión, deberán ser aprobadas por el funcionario que a tal efecto designe el Ministro del Poder Popular para la Agricultura y Tierras.
