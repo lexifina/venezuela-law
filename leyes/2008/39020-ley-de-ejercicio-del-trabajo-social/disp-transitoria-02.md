@@ -1,0 +1,1 @@
+Segunda: Mientras el Ejecutivo Nacional dicta el Reglamento de esta Ley, el Colegio Nacional de Trabajadoras Sociales y Trabajadores Sociales, se regirá por esta Ley, su respectivo Estatuto y Reglamento de Funcionamiento.
