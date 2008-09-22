@@ -1,0 +1,1 @@
+Tercera. Dentro de los noventa días continuos siguientes a la entrada en vigencia de esta Ley, los emisores de tarjetas de crédito, deben tener ajustados los sistemas de cómputo para el cumplimiento de los requisitos exigidos en la presentación de sus respectivos estados de cuenta.

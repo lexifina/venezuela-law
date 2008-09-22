@@ -1,0 +1,1 @@
+Primera: Dentro de los noventa días continuos siguientes a la entrada en vigencia de esta Ley, la Superintendencia de Bancos y Otras Instituciones Financieras (SUDEBAN) deberá publicar las normativas prudenciales establecidas en los artículos, 8, 9,10, 14, 21 y 39, de la presente Ley.
