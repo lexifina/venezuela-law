@@ -1,0 +1,1 @@
+Segunda: Dentro de los noventa días continuos siguientes a la publicación de la normativa prudencial que emita la Superintendencia de Bancos y Otras Instituciones Financieras (SUDEBAN), de conformidad con el artículo 8 de la presente Ley, los emisores deberán poner a disposición de los y las tarjetahabientes el folleto explicativo a que se refiere dicho artículo.
