@@ -377,3 +377,5 @@ CRBV · 2 versions, from 1999-12-30 (latest in force: 2009-02-19) · <https://ww
 | Preámbulo | [preambulo.md](preambulo.md) | 0 |  |
 | Aprobación y proclamación | [promulgacion.md](promulgacion.md) | 0 |  |
 | Títulos, capítulos y secciones | [titulos.md](titulos.md) | 0 |  |
+
+`notes.json`: Gaceta Oficial publication notes (G.O. 5.453 Ext. 2000 reprint; G.O. 5.908 Ext. 2009) and the official Enmienda N° 1 footnotes to Arts. 160, 162, 174, 192 and 230 (rebuilt by `tools/constitution/append.py`).
