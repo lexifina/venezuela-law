@@ -1,0 +1,3 @@
+PRIMERA. Hasta tanto la Asambiea Nacional dicte la ley que regule los procesos de referendo, el Poder Electoral a través del Consejo Nacional Electoral como órgano rector y máxima autoridad de acuerdo con lo dispuesto en cl artículo 22 de la Constitución de la República, desarrollará los instrumentos jurídicos especiales que regulen procesos de referendo cuando las circunstancias así lo exijan. Los de referendo se regirán por lo establecido en la Constitución de /la República, la Ley Orgánica del Poder Electoral, la presente Ley y en las demás leyes electorales.
+
+mp de combo emo ue me el Ley) y las normas reglamentarias que al efecto dicto el Consejo Nacional Electoral
