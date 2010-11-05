@@ -1,0 +1,1 @@
+Sexta. Las acciones para perseguir a los contraventoresde las disposiciones administrativas y las penas pecuniarias que a ellos se imponga por esta Ley, prescriben a los cinco años. La prescripción se computará de conformidad con lo previsto en el Código Civil.» - : .
