@@ -1,0 +1,1 @@
+Séptima. Quedan excluidos de la aplicación de esta Ley, los grupos” indígenas claramente determinados por las autoridades competentes, que consuman tradicionalmente el yopo en ceremonias mágico religiosas.
