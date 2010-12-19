@@ -1,0 +1,1 @@
+Tercera. El Tribunal Supremo de Justicia, en Sala Plena, a solicitud de la Sala Político-Administrativa, podrá modificar la nomenciatura de los tribunales de la Jurisdicción Contencioso Administrativa, conforme a esta Ley.

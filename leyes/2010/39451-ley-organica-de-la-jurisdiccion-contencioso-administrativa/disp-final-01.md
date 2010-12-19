@@ -1,0 +1,1 @@
+Única. Esta Ley entrará en vigencia a partir de su publicación en la Gaceta Oficial de la República Bolivariana de Venezuela, salvo lo dispuesto en el Título HI, relativo a la Estructura Orgánica de la Jurisdicción Contencioso Administrativa, que entrará en vigencia a partir de los ciento ochenta días de la referida publicación.
