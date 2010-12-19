@@ -1,0 +1,1 @@
+Primera. El Ejecutivo Nacional incluirá en la Ley de Presupuesto para el Ejercicio Fiscal correspondiente, los recursos económicos necesarios para la creación y funcionamiento de los tribunales de la Jurisdicción Contencioso Administrativa.
