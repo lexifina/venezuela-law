@@ -1,0 +1,1 @@
+Quinta. Sin perjuicio de las atribuciones del Procurador o Procuradora General de ta República, el Contralor o Contralora General de la República podrá designar representantes ante cualquier Tribunal, para sostener los derechos e intereses de la administración en los juicios con ucasión de los actos de la Contraloría.

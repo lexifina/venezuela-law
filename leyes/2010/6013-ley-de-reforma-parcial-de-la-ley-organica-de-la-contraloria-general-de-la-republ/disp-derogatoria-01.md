@@ -1,0 +1,1 @@
+Única. Se deroga la Ley Orgánica de la Contraloría General de la República, publicada en la Gaceta Oficial de la República de Venezuela NI 5.017 Extraordinario del trece (13) de diciembre de mil novecientos noventa y cinco (1995) y todas las demás disposiciones que colidan con la presente Ley.

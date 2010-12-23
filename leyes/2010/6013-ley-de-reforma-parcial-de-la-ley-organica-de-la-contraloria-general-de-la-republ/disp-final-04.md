@@ -1,0 +1,1 @@
+Cuarta. Los lapsos establecidos en esta Ley se computarán por días hábiles. salvo disposición expresa en contrario. Se entenderán por días hábiles los dispuestos como tales en la Ley Orgánica de Procedimientos Administrativos.

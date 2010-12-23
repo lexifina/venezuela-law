@@ -1,0 +1,1 @@
+Tercera. A partir de la publicación de la presente Ley en la Gaceta Oficial de la República Bolivariana de Venezuela, la Contraloría Cieneral de la República podrá designar provisionalmente a los contralores y contraloras de estados, hasta tanto sc dicte el Reglamento de la presente Ley.
