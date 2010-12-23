@@ -1,0 +1,1 @@
+Séptima. La Contraloría General de la República podrá ejercer en todo momento, previa resolución del Contralor o Contralora publicada en la Gaceta Oficial de ta República Bolivariana de Venezuela, cualquier tipo de contro! previo sobre las actuaciones de cualesquiera de los órganos que conforman el Poder Público, y éstos deberán acatar las decisiones que la Contraloría adopte.
