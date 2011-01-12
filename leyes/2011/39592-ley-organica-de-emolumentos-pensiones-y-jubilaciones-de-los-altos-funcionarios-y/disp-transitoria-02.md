@@ -1,0 +1,1 @@
+Segunda. Los órganos y enics del Estado deherán efectuar las transferencias de las cuentas nómina a que se refiere el artículo 27, en un lapso de sesenta días continuos siguientes a la entrada en vigencia de la presenta Exy.
