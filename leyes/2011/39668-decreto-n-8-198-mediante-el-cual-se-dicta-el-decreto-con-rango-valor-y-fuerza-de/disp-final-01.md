@@ -1,0 +1,1 @@
+PRIMERA. Quedan excluidas de la aplicación del presante Dacieto con Rango, Valor y Fuerza de Ley, las tierras urbanas o periurbanas con vocación agrícola, áreas naturales protegidas o bajo régimen de administración especial, ocupadas “y demarcadas por comunidades y pueblos indígenas y, cualquiera que sea requerida para el cumplimiento del objeto de otras leyes.
