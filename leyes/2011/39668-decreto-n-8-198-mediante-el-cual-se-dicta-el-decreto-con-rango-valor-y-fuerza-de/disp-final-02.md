@@ -1,0 +1,1 @@
+SEGUNDA. Quedan excluidas del procedimiento de regularización de la tenencia de la tierra urbana o periurbana, así como la garantía de permanencia en ella, quienes promuevan o realicen tomas y ocupaciones ilegales.

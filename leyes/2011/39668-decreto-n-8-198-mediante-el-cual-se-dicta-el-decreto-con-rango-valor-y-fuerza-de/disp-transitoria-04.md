@@ -1,0 +1,1 @@
+CUARTA. Los procedimientos de regularización de los asentamientos urbanos o periurbanos que se encuentren en curso no se paralizarán y se adecuarán a lo dispuesto en el presente Decreto con Rango Valor y Fuerza de Ley.
