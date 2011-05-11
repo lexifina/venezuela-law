@@ -1,0 +1,1 @@
+PRIMERA. Quedan excluidas de la aplicación del presónte Decreto con Rango, Valor y Fuerza de Ley, las tierras urbanas o periurbanas con vocación agricola, áreas naturales protegidas o bajo régimen de administración especial, ocupadas Y demarcadas por comunidades y pueblos indígenas y, cualquiera que sea requerida para el cumplimiento del objeto de otras leyes.

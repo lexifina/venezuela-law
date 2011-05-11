@@ -1,0 +1,1 @@
+SEGUNDA. Se deroga el Decreto 1.666 mediante el cugl se inicia el proceso de regularización de la tenencia de la tierra en los asentamientos urbanos populares, publicada en la Gaceta Oficial de la República Bolivariana de Venezuela N* 37.378, de fecha 04 de febrero de 2002.
