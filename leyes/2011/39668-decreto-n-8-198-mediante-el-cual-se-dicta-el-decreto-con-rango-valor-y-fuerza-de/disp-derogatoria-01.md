@@ -1,0 +1,1 @@
+PRIMERA. Se deroga la Ley Especial de Regularización Integral de la Tenencia de la Tierra de los Asentamientos Urbanos Populares, publicada en la gaceta Oficial de la República Bolivariana de Venezuela N* 38.480, de fecha 17 de agosto de 2006.
