@@ -1,0 +1,1 @@
+PRIMERA. Dentro del plazo de seis (06) meses contado a partir de la entrada en vigencia del presente Decreto con Rango, Valor y Fuerza de Ley, deberán adecuarse a las normas y previsiones aquí establecidas todas las relaciones de trabajo de los trabajadores y trabajadoras residenciales.
