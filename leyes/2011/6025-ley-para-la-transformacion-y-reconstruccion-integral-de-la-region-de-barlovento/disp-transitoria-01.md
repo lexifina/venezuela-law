@@ -1,0 +1,1 @@
+Única: Hasta tanto no entre en vigencia el Decreto con Rango, Valor y Fuerza de Ley de Tasas Portuarias, mediante publicación en Gaceta Oficial de la República Bolivariana de Venezuela, se seguirá aplicando los montos por concepto de tasas portuarias, que a la presente fecha han sido empleados.
