@@ -1,0 +1,1 @@
+Única: El presente Decreto con Rango, Valor y Fuerza de Ley de Tasas Portuarias entrará en vigencia vencidos los treinta (30) días continuos al de su publicación en la Gaceta Oficial de la República Bolivariana de Venezuela.

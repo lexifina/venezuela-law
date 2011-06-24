@@ -1,0 +1,1 @@
+Única: Queda derogada a partir de la publicación del Decreto con Rango, Valor y Fuerza de Ley de Tasas Portuarias en la Gaceta Oficial de la República Bolivariana de Venezuela, toda norma o instrumento legal contrario al contenido integro del mencionado Decreto.
