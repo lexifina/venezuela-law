@@ -1,0 +1,1 @@
+Cuarta. El Ejecutivo Nacional, a través del Plan Nacional del Deporte, la Actividad Física y la Educación Física, asegurará y garantizará la adecuación del subsistema de educación básica a lo previsto en la presente Ley, en un lapso que no excederá de tres años, contados a partir de ¡a entrada en vigencia de esta Ley.

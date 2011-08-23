@@ -1,0 +1,1 @@
+Novena. En un lapso que no > excederá de dos años contados a partir de la publicación de la presente Ley, deberá dictarse la Ley del Deporte Profesional, “que atienda a las mejores practicas en este sector, en observancia de las necesidades y factores inherentes a cada disciplina deportiva, con sujeción a los principios expresados en esta Ley.

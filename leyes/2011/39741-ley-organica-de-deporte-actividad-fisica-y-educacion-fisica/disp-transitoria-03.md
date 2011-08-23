@@ -1,0 +1,1 @@
+Tercera. Las organizaciones sociales promotoras del deporte del tipo asociativo realizarán las elecciones de sus juntas directivas y consejos de honor según los métodos aquí previstos, en un lapso que no excederá de dos años, contados a partir de la entrada en vigencia de la presente Ley.
