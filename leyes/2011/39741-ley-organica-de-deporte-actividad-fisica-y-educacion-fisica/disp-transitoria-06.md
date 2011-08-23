@@ -1,0 +1,1 @@
+Sexta. A los fines de la adecuación organizativa y funcional del Instituto Nacional de Deportes a esta Ley, el Ejecutivo Nacional, en un lapso que no excederá de treinta días continuos a partir su publicación en la Gaceta Oficial de la República Bolivariana de Venezuela, decretará el alcance y los términos de la reorganización administrativa de dicho Instituto.

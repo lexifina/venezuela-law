@@ -1,0 +1,1 @@
+Única. Se deroga la Ley del Deporte publicada en la Gaceta: Oficial de la República de Venezuela N” 4.975 Extraordinario de fecha 25 de septiembre de -1995 y las demás normas que sean contrarias a la presente Ley.
