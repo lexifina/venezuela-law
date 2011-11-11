@@ -1,0 +1,1 @@
+SEGUNDA. El presente Decreto con Rango, Valor y Fuerza de Ley Orgánica de las Dependencias Federales, entrará en vigencia apartir de su publicación en la Gaceta Oficial de la República Bolivariana de Venezuela.
