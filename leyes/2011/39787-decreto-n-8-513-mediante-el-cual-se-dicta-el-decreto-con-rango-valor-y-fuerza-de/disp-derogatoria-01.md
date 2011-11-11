@@ -1,0 +1,1 @@
+Única. Se deroga la Ley Orgánica de las Dependencias Federales, publicada en la Gaceta Oficial de los Estados Unidos de Venezuela número 19.624, de fecha 20 de julio de 1938, así como las demás disposiciones que colidan con 'el presente Decreto con Rango, Valor y Fuerza de Ley Orgánica.
