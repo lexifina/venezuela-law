@@ -1,0 +1,1 @@
+ÚNICA: El presente Decreto con Rango, Valor y Fuerza de Ley Especial tendrá una vigencia de dos (2) años, contados a partir de la fecha de su publicación en la Gaceta Oficial de la República Bolivariana de Venezuela.
