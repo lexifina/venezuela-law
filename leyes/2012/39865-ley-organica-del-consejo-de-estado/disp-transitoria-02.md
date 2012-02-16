@@ -1,0 +1,1 @@
+Segunda. Hasta tanto se apruebe el Reglamento del presente Decreto con Rango, Valor y Fuerza de Ley Orgánica, en el cual se establezca el mecanismo de selección de los voceros o voceras de las organizaciones de base del Poder Popular, éstos o éstas serán seleccionados o seleccionadas por el Ministerio del Poder Popular con competencia en materia de participación ciudadana.
