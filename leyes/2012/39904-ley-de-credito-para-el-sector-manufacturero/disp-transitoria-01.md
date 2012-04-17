@@ -1,0 +1,1 @@
+Única. El presente Decreto con Rango, Valor y Fuerza de Ley, abarcará dentro de su ámbito de aplicación a los Bancos Comerciales hasta tanto se transformen en Bancos Universales, de acuerdo a la Reforma de Ley de Instituciones del Sector Bancario.
