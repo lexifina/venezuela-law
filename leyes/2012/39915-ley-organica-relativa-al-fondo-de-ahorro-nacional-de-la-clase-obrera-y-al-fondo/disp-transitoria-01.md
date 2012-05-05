@@ -1,0 +1,1 @@
+Unica. Durante el ejercicio económico que culmina el 31 de diciembre de 2012, los Fondos quedan relevados del cumplimiento de la publicación prevista en el artículo 89 de la Ley Orgánica de Administración Financiera del Sector Público.
