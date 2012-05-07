@@ -1,0 +1,1 @@
+Sexta. Hasta tanto no entre en vigencia una ¡ey especial que establezca las formas de participación de los trabajadores y trabajadoras en la gestión de las entidades de trabajo, los directores y directoras laborales en las entidades de trabajo públicas continuarán cumpliendo sus funciones por el periodo para el cua! fueron electos o electas.
