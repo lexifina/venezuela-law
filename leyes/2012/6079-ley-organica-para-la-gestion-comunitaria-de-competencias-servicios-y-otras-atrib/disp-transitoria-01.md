@@ -1,0 +1,1 @@
+Primera. Dentro del plazo de noventa (90) días siguiente a la entrada en vigencia del presente Decreto con Rango, Valor y Fuerza de Ley Orgánica, los órganos y entes del Poder Público Nacional, las entidades político territoriales, así como los sujetos de transferencia, deberán adaptar su estructura orgánica o institucional a las disposiciones del presente instrumento normativo.
