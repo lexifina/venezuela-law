@@ -1,0 +1,1 @@
+Segunda. El Presidente de la República dictará el Reglamento del presente Decreto con Rango, Valor y Fuerza de Ley Orgánica dentro de los noventa (90) días siguientes a su-publicación en Gaceta Oficial de la República Bolivariana de Venezuela.
