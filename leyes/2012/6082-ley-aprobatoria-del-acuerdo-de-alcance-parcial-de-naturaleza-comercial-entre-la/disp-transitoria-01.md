@@ -1,0 +1,1 @@
+Artículo 13.- No obstante a lo previsto en el Capitulo IX, articulo 11, las Partes establecen que el presente Acuerdo no entrará en vigencia hasta tanto sean acordados los anexos a los que hace referencia los artículos 2,3, 4, 5,6, 7 y 10, que hacen parte integral de este Acuerdo. Las Partes se comprometen acordar los mencionados anexos antes del 30 de diciembre de 2011.
