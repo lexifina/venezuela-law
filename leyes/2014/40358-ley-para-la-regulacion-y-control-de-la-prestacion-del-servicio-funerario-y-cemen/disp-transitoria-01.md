@@ -1,0 +1,1 @@
+Primera. El Estado dispondrá de un lapso de dos años para hacer la adecuación y dotación de lo dispuesto en el artículo 53 de la presente Ley, para lo cual los entes competentes dispondrán en sus respectivas partidas presupuestarias de los ejercicios fiscales correspondientes, a partir de la entrada en vigencia de la presente ley.

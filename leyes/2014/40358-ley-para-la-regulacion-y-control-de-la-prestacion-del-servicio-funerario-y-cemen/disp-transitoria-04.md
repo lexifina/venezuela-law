@@ -1,0 +1,1 @@
+Cuarta. Hasta tanto el órgano o ente con competencia en materia de costos y precios no fije los precios de la prestación de los servicios funerarios, cementerios, cremación y traslados, el precio de los ataúdes que cobran las Empresas que prestan estos servicios, no será superior a su costo de adquisición en la fabrica de umas, mas un veinte por ciento (20%).

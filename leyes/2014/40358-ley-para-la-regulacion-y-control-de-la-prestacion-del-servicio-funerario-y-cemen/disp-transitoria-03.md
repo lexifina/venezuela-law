@@ -1,0 +1,1 @@
+Tercera. El órgano con competencia en materia de costos y precios fijará los precios de la prestación de los servicios funerarios, cementerios, cremación y traslados, en un lapso no mayor de ciento veinte días, a partir de la entrada en vigencia de la presente Ley.

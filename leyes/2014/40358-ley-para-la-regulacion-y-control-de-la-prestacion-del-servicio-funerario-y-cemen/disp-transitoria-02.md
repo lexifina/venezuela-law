@@ -1,0 +1,1 @@
+Segunda. Las empresas funerarias y de cementerios, actualmente en funcionamiento, tendrán un lapso de noventa días continuos, contados a partir de la fecha del inicio de funcionamiento del Consejo Nacional Integral de Servicios Funerarios y de Cementerios, para formalizar su respectivo registro.
