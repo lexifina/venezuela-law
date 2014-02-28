@@ -1,0 +1,1 @@
+Primera. Se deroga el Decreto con Rango, Valor y Fuerza de Ley Contra los Ilícitos Cambiarios, publicada en la Gaceta Oficial de la República Bolivariana de Venezuela No. 6.117 Extraordinario, de fecha 04 de diciembre de 2013. Quedan igualmente derogadas todas aquellas disposiciones normativas que contravengan lo establecido en este Decreto Ley en cuanto colidan.
