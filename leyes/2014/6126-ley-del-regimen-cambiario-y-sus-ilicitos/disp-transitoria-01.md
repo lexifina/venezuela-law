@@ -1,0 +1,1 @@
+Primera. Todos los procedimientos administrativos en curso, iniciados bajo la vigencia de las leyes anteriores en la materia, se regirán en el fondo y la forma por las normas de este Decreto Ley, salvo en los casos en que existan disposiciones que resulten más favorables a los sujetos, como la Constitución lo establece.

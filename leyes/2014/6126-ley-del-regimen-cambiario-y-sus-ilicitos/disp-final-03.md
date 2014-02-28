@@ -1,0 +1,1 @@
+Tercera. El presente Decreto con Rango, Valor y Fuerza de Ley Contra los Ilícitos Cambiarios entrará en vigencia a partir de su publicación en la Gaceta Oficial de la República Bolivariana de Venezuela.
