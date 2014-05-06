@@ -1,0 +1,1 @@
+Única. El Ministerio del Poder Popular con competencia en la materia, dictará el reglamento respectivo en un lapso de treinta días continuos contados a partir de la entrada en vigencia de la presente Ley.
