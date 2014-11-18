@@ -1,0 +1,1 @@
+Única: El Ejecutivo Nacional, dentro de los ciento ochenta (180) días siguientes a la publicación del presente Decreto con Rango, Valor y Fuerza de Ley de Reforma de Ley, deberá dictar los Reglamentos que desarrollen sus disposiciones, atendiendo a la naturaleza de las materias en él reguladas.
