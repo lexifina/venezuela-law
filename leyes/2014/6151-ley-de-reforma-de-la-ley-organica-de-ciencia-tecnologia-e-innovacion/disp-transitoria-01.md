@@ -1,0 +1,1 @@
+Única. El Ejecutivo Nacional tendrá un plazo de un año a partir de la publicación del presente Decreto con Rango, Valor y Fuerza de Ley, para dictar los reglamentos necesarios del Presente Decreto con Rango, Valor y Fuerza de Ley.
