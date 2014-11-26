@@ -1,0 +1,3 @@
+SEGUNDA. Las cotizaciones de los trabajadores o trabajadoras al servicio de los órganos y entes de la Administración Pública, enteradas en fondos distintos al previsto en el presente Decreto con Rango, Valor y Fuerza de Ley para el otorgamiento del beneficio de jubilación o pensión, en virtud de acuerdos o convenciones colectivas de trabajo durante el tiempo que hayan laborado en condición de obreros u obreras al servicio de éstos, les serán computadas a todos los efectos y serán transferidas a la Tesorería de Seguridad Social, a fin de que ésta continúe su administración.
+
+Certificación de la discapacidad
