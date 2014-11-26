@@ -1,0 +1,1 @@
+CUARTA. El Ministerio del Poder Popular con competencia en materia de Planificación actualizará el Registro Nacional de jubilados, jubiladas, pensionados y pensionadas con la información obtenida a través del censo previsto en la
