@@ -1,0 +1,1 @@
+PRIMERA. Se deroga la Ley del Estatuto sobre el Régimen de Jubilaciones y Pensiones de los Funcionarios, Funcionarias, Empleados y Empleadas de la Administración Pública Nacional, de los Estados y de los Municipios, publicada en la Gaceta Oficial de la República Bolivariana de Venezuela N9 5.976 Extraordinario, de fecha 24 de mayo de 2010.
