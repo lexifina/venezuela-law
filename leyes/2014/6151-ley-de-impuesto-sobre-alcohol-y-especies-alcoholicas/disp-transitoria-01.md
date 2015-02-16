@@ -1,0 +1,1 @@
+Única. Hasta tanto el ministerio del poder popular con competencia en materia de seguridad ciudadana establezca los lineamientos previstos en este Decreto con Rango, Valor y Fuerza de Ley, correspondientes al expendio y horarios de bebidas alcohólicas, permanecerán vigentes las ordenanzas municipales que regulan la materia.
