@@ -1,0 +1,1 @@
+Segunda. A partir del 1% de enero de 2016, el personal al servicio del Centro Nacional de Comercio Exterior (CENCOEX), será de libre nombramiento y remoción, en virtud de las atribuciones del mencionado instituto público.
