@@ -1,0 +1,1 @@
+Única. Se deroga el Decreto con Rango, Valor y Fuerza de Ley del Régimen Cambiario y sus Ilícitos, publicado en la Gaceta Oficial de la República Bolivariana de Venezuela N9 6.150 Extraordinario, de fecha 18 de noviembre de 2014, Quedan derogadas todas aquellas disposiciones normativas en cuanto colidan con lo establecido en este Decreto con Rango, Valor y Fuerza de Ley.
