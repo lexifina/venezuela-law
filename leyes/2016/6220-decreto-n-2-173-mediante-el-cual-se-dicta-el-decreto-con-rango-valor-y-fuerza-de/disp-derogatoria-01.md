@@ -1,0 +1,1 @@
+Unica. Se deroga el Decreto con Rango, Valor y Fuerza de Ley Orgánica de la Procuraduría General de la República, publicado en la Gaceta Oficial de la República Bolivariana de Venezuela N* 5.892 Extraordinario de fecha 31 de julio de 2008.
