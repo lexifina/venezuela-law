@@ -1,0 +1,1 @@
+ÚNICA. El incumplimiento de los Precios Acordados será sancionado de conformidad con lo previsto en el Decreto con Rango, Valor y Fuerza de Ley Orgánica de Precios Justos, hasta tanto se cree el Sistema Integrado de Seguimiento y Control para el Abastecimiento Soberano y Cumplimiento de la Política de Precios.
