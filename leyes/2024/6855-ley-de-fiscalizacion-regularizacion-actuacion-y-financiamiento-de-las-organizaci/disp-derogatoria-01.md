@@ -1,0 +1,1 @@
+ÚNICA. Esta Ley entrará en vigencia a partir de su publicación en la Gaceta Oficial de la República Bolivariana de Venezuela. Dado, firmado y sellado en el Palacio Federal Legislativo, sede de la Asamblea Nacional, en Caracas, a los quince días del mes de agosto de dos mil veinticuatro. Años 214° de la Independencia, 165° de la Federación y 25° de la Revolución Bolivariana.
