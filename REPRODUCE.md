@@ -409,3 +409,12 @@ The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
 - A model selected metadata and parser boundaries; legal text comes only from the official PDF text layer. No OCR or model-authored legal text.
+
+## Codes and earlier laws from secondary copies (from 2026-11-27)
+
+Built by Lexifina's build scripts (ve_fetch.py, ve_parse.py, ve_build.py): gacetaoficial.gob.ve and tsj.gob.ve time out
+at TCP level. Sources: WIPO Lex (Código Civil, Código de Comercio, Código de Procedimiento Civil, Código Penal 2000)
+and FAOLEX (every Venezuelan legislation record listed in its public sitemaps, PDF with a text layer). Each PDF's own
+text layer is split at "Artículo N" lines taken in sequence; no OCR. Dates: see STRUCTURE.md. A version older than the
+one a folder already holds is held, because the history is never rewritten; a gazette already in this repository is
+skipped.
