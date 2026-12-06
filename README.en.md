@@ -11,11 +11,11 @@ The national law of Venezuela as a git history: one file per provision, one comm
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Venezuela's national law, which global-law reads at `venezuela/national/acts/`.
 
-**What is in it now:** the Constitution of 1999 with its Enmienda N° 1 of 2009, and that of 1961; 8 codes, among them the Código Civil (1982), the Código Penal (2000 and 2005), the Código de Comercio (1955), the Código de Procedimiento Civil (1990), the Código Orgánico Procesal Penal; 129 laws and decree-laws; and 3 decrees, 0 resolutions, 0 providencias and 0 other acts, mostly from FAOLEX. See [`STRUCTURE.md`](STRUCTURE.md).
+**What is in it now:** the Constitution of 1999 with its Enmienda N° 1 of 2009, and that of 1961; 8 codes and the Ley Orgánica del Trabajo, los Trabajadores y las Trabajadoras (LOTTT), among them the Código Civil (1982), the Código Penal (2000 and 2005), the Código de Comercio (1955), the Código de Procedimiento Civil (1990) and the Código Orgánico Procesal Penal; 296 laws and decree-laws; and 3 decrees. See [`STRUCTURE.md`](STRUCTURE.md).
 
 Each act is a folder by type and year (`codigos/codigo-civil/`, `leyes/2026/6978-ley-organica-de-hidrocarburos/`, `decretos/<año>/...`; see [`STRUCTURE.md`](STRUCTURE.md)), with one file per article: `constitucion/art-230.md` is art. 230 of the Constitution, on the presidential term. Each folder's `README.md` lists its provisions, and its `titulos.md` its headings.
 
-The text is in Spanish. The laws of 2020-2026 come from born-digital gazettes, only the characters the page actually prints ([`tools/gazette_text.py`](tools/gazette_text.py)); the codes and older laws come from secondary copies (FAOLEX, WIPO Lex) with their own text layer, marked `Source-status: secondary copy` (and `Text-source: publisher OCR` where the publisher made that layer by OCR). No OCR is run here.
+The text is in Spanish. Laws from 2011 on come from the Gaceta Oficial published by the Imprenta Nacional (www.gacetaoficial.gob.ve): the text layer of born-digital gazettes ([`tools/gazette_text.py`](tools/gazette_text.py)) or, for scanned gazettes, an OCR reading made here (Tesseract, uncorrected), marked `Text-source: OCR`. The codes and older laws come from secondary copies with their own text layer: FAOLEX, WIPO Lex and the Asamblea Nacional's Servicio Autónomo de Información Legislativa documents published by Justia Venezuela, marked `Source-status: secondary copy`.
 
 ## Questions as git commands
 
