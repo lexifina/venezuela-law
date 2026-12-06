@@ -11,7 +11,7 @@ El derecho nacional de Venezuela como historial de git: un archivo por disposici
 
 Forma parte de [lexifina/global-law](https://github.com/lexifina/global-law), un único historial de git para el derecho de todos los países: este es el derecho nacional de Venezuela, que global-law lee en `venezuela/national/acts/`.
 
-**Qué contiene ahora:** la Constitución de 1999 con su Enmienda N° 1 de 2009 y la de 1961; 8 códigos y la Ley Orgánica del Trabajo, los Trabajadores y las Trabajadoras (LOTTT), entre ellos el Código Civil (1982), el Código Penal (2000 y 2005), el Código de Comercio (1955), el Código de Procedimiento Civil (1990) y el Código Orgánico Procesal Penal; 368 leyes y decretos-ley; y 3 decretos. Véase [`STRUCTURE.md`](STRUCTURE.md).
+**Qué contiene ahora:** la Constitución de 1999 con su Enmienda N° 1 de 2009 y la de 1961; 8 códigos y la Ley Orgánica del Trabajo, los Trabajadores y las Trabajadoras (LOTTT), entre ellos el Código Civil (1982), el Código Penal (2000 y 2005), el Código de Comercio (1955), el Código de Procedimiento Civil (1990) y el Código Orgánico Procesal Penal; 446 leyes y decretos-ley; y 3 decretos. Véase [`STRUCTURE.md`](STRUCTURE.md).
 
 Cada acto es una carpeta según su tipo y año (`codigos/codigo-civil/`, `leyes/2026/6978-ley-organica-de-hidrocarburos/`, `decretos/<año>/...`; véase [`STRUCTURE.md`](STRUCTURE.md)), con un archivo por artículo: `constitucion/art-230.md` es el art. 230 de la Constitución, sobre el período presidencial. El `README.md` de cada carpeta enumera sus disposiciones, y su `titulos.md`, sus encabezados.
 
