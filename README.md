@@ -11,11 +11,11 @@ El derecho nacional de Venezuela como historial de git: un archivo por disposici
 
 Forma parte de [lexifina/global-law](https://github.com/lexifina/global-law), un único historial de git para el derecho de todos los países: este es el derecho nacional de Venezuela, que global-law lee en `venezuela/national/acts/`.
 
-**Qué contiene ahora:** la Constitución de 1999 con su Enmienda N° 1 de 2009 y la de 1961; 8 códigos, entre ellos el Código Civil (1982), el Código Penal (2000 y 2005), el Código de Comercio (1955), el Código de Procedimiento Civil (1990), el Código Orgánico Procesal Penal; 129 leyes y decretos-ley; y 3 decretos, 0 resoluciones, 0 providencias y 0 otros actos, sobre todo de FAOLEX. Véase [`STRUCTURE.md`](STRUCTURE.md).
+**Qué contiene ahora:** la Constitución de 1999 con su Enmienda N° 1 de 2009 y la de 1961; 8 códigos y la Ley Orgánica del Trabajo, los Trabajadores y las Trabajadoras (LOTTT), entre ellos el Código Civil (1982), el Código Penal (2000 y 2005), el Código de Comercio (1955), el Código de Procedimiento Civil (1990) y el Código Orgánico Procesal Penal; 296 leyes y decretos-ley; y 3 decretos. Véase [`STRUCTURE.md`](STRUCTURE.md).
 
 Cada acto es una carpeta según su tipo y año (`codigos/codigo-civil/`, `leyes/2026/6978-ley-organica-de-hidrocarburos/`, `decretos/<año>/...`; véase [`STRUCTURE.md`](STRUCTURE.md)), con un archivo por artículo: `constitucion/art-230.md` es el art. 230 de la Constitución, sobre el período presidencial. El `README.md` de cada carpeta enumera sus disposiciones, y su `titulos.md`, sus encabezados.
 
-El texto está en español. Las leyes de 2020-2026 proceden de gacetas nativas digitales, solo los caracteres que la página imprime realmente ([`tools/gazette_text.py`](tools/gazette_text.py)); los códigos y las leyes anteriores, de copias secundarias (FAOLEX, WIPO Lex) con su propia capa de texto, marcadas `Source-status: secondary copy` (y `Text-source: publisher OCR` cuando esa capa la hizo el editor por OCR). Aquí no se usa OCR.
+El texto está en español. Las leyes de 2011 en adelante proceden de la Gaceta Oficial que publica la Imprenta Nacional (www.gacetaoficial.gob.ve): la capa de texto de las gacetas nativas digitales ([`tools/gazette_text.py`](tools/gazette_text.py)) o, en las gacetas escaneadas, una lectura OCR hecha aquí (Tesseract, sin corregir), marcada `Text-source: OCR`. Los códigos y las leyes anteriores proceden de copias secundarias con su propia capa de texto: FAOLEX, WIPO Lex y los documentos del Servicio Autónomo de Información Legislativa de la Asamblea Nacional publicados por Justia Venezuela, marcadas `Source-status: secondary copy`.
 
 ## Preguntas como comandos de git
 
