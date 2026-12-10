@@ -86,7 +86,7 @@ Each change is credited to the act that made it, at an address that cannot exist
 
 See [`LICENSE`](LICENSE). The legal texts are official acts of the Bolivarian Republic of Venezuela, published in the Gaceta Oficial; the Ley sobre el Derecho de Autor (1993, art. 11) is understood to exclude official acts from protection, a reading not checked against the gazette text. Lexifina's own contributions (the arrangement of the history, the commit messages, the tables and the tools) are CC0 1.0.
 
-No AI model wrote, translated or corrected legal text, and none runs at build time. Claude Code running Claude Opus 5.5 wrote the scripts and selected metadata and parser boundaries; the legal text comes only from the text layer of the official PDFs and of the secondary copies (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and none runs at build time. An AI model wrote the scripts and selected metadata and parser boundaries; the legal text comes only from the text layer of the official PDFs and of the secondary copies (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
